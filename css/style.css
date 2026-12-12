@@ -1,0 +1,128 @@
+
+/* ===================================
+   PERSONAL EXPENSE TRACKER
+   MODERN GEN-Z FINTECH DESIGN
+=================================== */
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* Design Tokens */
+:root {
+    --bg: #0b0b10;
+    --sidebar: #101017;
+    --surface: #15151f;
+    --surface-hover: #1c1c29;
+    --border: #282835;
+
+    --purple: #a78bfa;
+    --purple-glow: rgba(167, 139, 250, 0.15);
+    --lime: #c4f56a;
+    --green: #82e6b0;
+    --red: #ff8295;
+
+    --text: #f5f3ff;
+    --muted: #888899;
+
+    --radius: 20px;
+}
+
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+/* Main Layout */
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 245px;
+    min-width: 245px;
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    padding: 32px 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 55px;
+}
+
+.sidebar h2::before {
+    content: '✳';
+    color: var(--lime);
+    margin-right: 9px;
+}
+
+.sidebar h2 span {
+    color: var(--purple);
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 14px 15px;
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+.sidebar nav a:nth-child(1)::before { content: '◫'; }
+.sidebar nav a:nth-child(2)::before { content: '⇄'; }
+.sidebar nav a:nth-child(3)::before { content: '◷'; }
+.sidebar nav a:nth-child(4)::before { content: '⚙'; }
+
+.sidebar nav a::before {
+    font-size: 18px;
+}
+
+.sidebar nav a:hover {
+    color: white;
+    background: var(--surface-hover);
+}
+
+.sidebar nav a.active {
+    color: var(--purple);
+    background: var(--purple-glow);
+    border: 1px solid rgba(167,139,250,0.15);
+}

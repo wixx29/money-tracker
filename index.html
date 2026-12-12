@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Expense Tracker</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Expense<span>Track</span></h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Transactions</a>
+                <a href="#">Analytics</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <main class="main-content">
+
+            
+<header class="topbar">
+    <div class="welcome-copy">
+        <span class="eyebrow">YOUR MONEY, YOUR RULES ✦</span>
+        <h1>Money, but make it <span>mindful.</span></h1>
+        <p>Your personal space to track, manage and grow your money.</p>
+    </div>
+
+    <div class="header-actions">
+        <div class="date-pill">
+            <span class="status-dot"></span>
+            YOUR FINANCE SPACE
+        </div>
+
+        <button id="addTransactionBtn">
+            <span>+</span> Add transaction
+        </button>
+    </div>
+</header>
+
+
+        <!-- summery cards-->   
+<section class="summary-cards">
+
+    <div class="card balance-card">
+        <div class="card-top">
+            <span>✦ TOTAL BALANCE</span>
+            <span class="card-icon">◈</span>
+        </div>
+        <h2 id="balance">₹0</h2>
+        <p>Your available money</p>
+    </div>
+
+    <div class="card income-card">
+        <div class="card-top">
+            <span>↗ TOTAL INCOME</span>
+            <span class="card-icon">↑</span>
+        </div>
+        <h2 id="income">₹0</h2>
+        <p>Money coming in</p>
+    </div>
+
+    <div class="card expense-card">
+        <div class="card-top">
+            <span>↘ TOTAL EXPENSES</span>
+            <span class="card-icon">↓</span>
+        </div>
+        <h2 id="expense">₹0</h2>
+        <p>Money going out</p>
+    </div>
+
+</section>
+
+
+
+<!-- Monthly Summary Section -->
+
+<section class="monthly-section">
+
+    <div class="section-header">
+        <div>
+            <h3>Monthly Financial Summary</h3>
+            <p>Track your monthly financial performance.</p>
+        </div>
+
+        <input type="month" id="monthFilter">
+    </div>
+
+    <div class="monthly-cards">
+
+        <div class="card">
+            <p>Monthly Income</p>
+            <h2 id="monthlyIncome">₹0</h2>
+        </div>
+
+        <div class="card">
+            <p>Monthly Expenses</p>
+            <h2 id="monthlyExpense">₹0</h2>
+        </div>
+
+        <div class="card">
+            <p>Monthly Savings</p>
+            <h2 id="monthlySavings">₹0</h2>
+        </div>
+
+        <div class="card">
+            <p>Savings Rate</p>
+            <h2 id="savingsRate">0%</h2>
+        </div>
+
+    </div>
+
+    <div class="category-breakdown">
+        <h3>Monthly Expense Breakdown</h3>
+
+        <div id="categoryBreakdown">
+            <p>No expenses for this month.</p>
+        </div>
+    </div>
+
+</section>
