@@ -730,6 +730,34 @@ button {
     }
 }
 
+/* smooth scrolling css*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+.main-content section {
+    scroll-margin-top: 30px;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: var(--muted);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    background: rgba(167, 139, 250, 0.12);
+    color: var(--purple);
+}
+
+/*----------------------------------*/
 @media (max-width: 380px) {
     .monthly-cards {
         grid-template-columns: 1fr;

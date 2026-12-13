@@ -238,6 +238,7 @@ transactionForm.addEventListener("submit", function (event) {
     }
 
     transactions.push(transaction);
+    localStorage.setItem("transactions", JSON.stringify(transactions));
 
     saveTransactions();
 
@@ -511,10 +512,11 @@ function updateCharts() {
 
 // 14. Add Transaction Button
 
-addTransactionBtn.addEventListener("click", function () {
+addTransactionBtn.addEventListener("click", function() {
 
-    document.getElementById("transactionFormSection")
-        .scrollIntoView({ behavior: "smooth" });
+    transactionForm.scrollIntoView({
+        behavior: "smooth"
+    });
 
     amountInput.focus();
 
@@ -684,6 +686,47 @@ clearFilter.addEventListener("click", function () {
     transactionMonth.value = "";
 
     displayTransactions();
+
+});
+
+// Sidebar Navigation
+
+const navLinks = document.querySelectorAll(".nav-link");
+
+navLinks.forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.forEach(function(item) {
+            item.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+    });
+
+});
+
+//reset transection button working code
+
+const resetTransactionsBtn = document.getElementById("resetTransactionsBtn");
+
+resetTransactionsBtn.addEventListener("click", function() {
+
+    const confirmReset = confirm(
+        "Are you sure you want to delete all transactions?"
+    );
+
+    if (confirmReset) {
+
+        transactions = [];
+
+        localStorage.removeItem("transactions");
+
+        refreshDashboard();
+
+        alert("All transactions have been reset!");
+    }
 
 });
 
