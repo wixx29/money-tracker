@@ -222,52 +222,7 @@
 </section>
 
 
-<!-- Monthly Summary Section -->
 
-<section class="monthly-section">
-
-    <div class="section-header">
-        <div>
-            <h3>Monthly Financial Summary</h3>
-            <p>Track your monthly financial performance.</p>
-        </div>
-
-        <input type="month" id="monthFilter">
-    </div>
-
-    <div class="monthly-cards">
-
-        <div class="card">
-            <p>Monthly Income</p>
-            <h2 id="monthlyIncome">₹0</h2>
-        </div>
-
-        <div class="card">
-            <p>Monthly Expenses</p>
-            <h2 id="monthlyExpense">₹0</h2>
-        </div>
-
-        <div class="card">
-            <p>Monthly Savings</p>
-            <h2 id="monthlySavings">₹0</h2>
-        </div>
-
-        <div class="card">
-            <p>Savings Rate</p>
-            <h2 id="savingsRate">0%</h2>
-        </div>
-
-    </div>
-
-    <div class="category-breakdown">
-        <h3>Monthly Expense Breakdown</h3>
-
-        <div id="categoryBreakdown">
-            <p>No expenses for this month.</p>
-        </div>
-    </div>
-
-</section>
 
 
 <!-- Recent Transactions -->
@@ -276,6 +231,20 @@
     <div class="section-header">
         <h3>Recent Transactions</h3>
         <span id="transactionCount">0 Transactions</span>
+    </div>
+
+    <div class="transaction-filter">
+
+        <label for="transactionMonth">
+            Filter Transactions:
+        </label>
+
+        <input type="month" id="transactionMonth">
+
+        <button type="button" id="clearFilter">
+            Clear Filter
+        </button>
+
     </div>
 
     <div id="transactionList">

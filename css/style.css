@@ -441,8 +441,15 @@ button {
 }
 
 .chart-card {
+    position: relative;
     min-width: 0;
-    transition: 0.3s ease;
+    height: 350px;
+    padding: 24px;
+}
+
+.chart-card canvas {
+    width: 100% !important;
+    height: 280px !important;
 }
 
 .chart-card:hover {
@@ -455,19 +462,10 @@ button {
     margin-bottom: 25px;
 }
 
-.chart-card canvas {
-    width: 100% !important;
-    height: 260px !important;
-}
 
-.chart-card {
-    min-height: 350px;
-    padding: 24px;
-}
 
-.chart-card canvas {
-    max-height: 280px;
-}
+
+
 
 /* Form */
 
